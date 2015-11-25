@@ -104,5 +104,5 @@
 </html>
 ```
 
-El resultado de estos códigos es el siguiente:
-[RESULTADO](http://indinet.es/codiad/workspace/tamara/HTML/ejercicio%20mi%20primera%20pagina%20web.html)
+El resultado quedaria de esta manera:
+[Mi primera página web](http://indinet.es/codiad/workspace/tamara/HTML/ejercicio%20mi%20primera%20pagina%20web.html)
