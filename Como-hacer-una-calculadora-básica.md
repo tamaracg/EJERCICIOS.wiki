@@ -145,7 +145,7 @@
 			height:20px;
 			border: 1px solid black;
 		}
-		.pantalla{
+		#pantalla{
 			background-color:#27959C;
 		}
 		
