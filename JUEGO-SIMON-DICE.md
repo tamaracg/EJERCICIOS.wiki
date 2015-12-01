@@ -159,7 +159,6 @@
 	
 </body>
 </html>
-
+```
 [juego](http://indinet.es/codiad/workspace/tamara/ejercicios.html/Simon.html)
 
-```
