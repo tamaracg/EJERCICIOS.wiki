@@ -133,4 +133,4 @@
 ````
 La imagen quedaría:
 
-[imagen](file:///C:/Users/tame/Desktop/tamara/menus.html)
+[imagen_navegacion](file:///C:/Users/tame/Desktop/tamara/menus.html)
