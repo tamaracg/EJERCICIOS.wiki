@@ -129,9 +129,10 @@
 <!-- pie:end -->
 </body>
 </html>
-
+```
 
 La imagen quedaría:
 
-[imagen_navegacion](file:///C:/Users/tame/Desktop/tamara/menus.html)
-```
+
+[imagen]
+(file:///C:/Users/tame/Desktop/tamara/menus.html)
